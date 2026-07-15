@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRM 캠페인 통합 대시보드</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-left">
+    <h1>CRM 캠페인 통합 대시보드</h1>
+    <span id="meta-chip" class="meta-chip" hidden></span>
+  </div>
+  <div class="topbar-right">
+    <label class="toggle" title="프로모션·모수에 '직원'이 포함된 발송을 지표에 포함합니다">
+      <input type="checkbox" id="emp-toggle">
+      <span class="knob"></span>
+      <span>직원 발송 포함</span>
+    </label>
+    <button id="refresh-btn" class="btn btn-primary">새로고침</button>
+  </div>
+</header>
+
+<div id="banner-root"></div>
+
+<div class="filterbar" id="filterbar"></div>
+
+<nav class="tabs" id="tabs">
+  <button class="tab" data-tab="routine">루틴 캠페인</button>
+  <button class="tab" data-tab="daily">데일리 캠페인</button>
+  <button class="tab" data-tab="spot">스팟 캠페인</button>
+  <button class="tab" data-tab="all">전체 통합</button>
+</nav>
+
+<main id="view"></main>
+
+<footer class="foot" id="foot"></footer>
+
+<div id="modal-root"></div>
+
+<div id="loading" class="loading-overlay">
+  <div class="loading-card">
+    <div class="spinner"></div>
+    <p id="loading-text">구글 시트에서 데이터를 불러오는 중입니다… (약 5~10초)</p>
+  </div>
+</div>
+
+<script src="lib/chart.umd.min.js" charset="utf-8"></script>
+<script src="js/format.js" charset="utf-8"></script>
+<script src="js/data-model.js" charset="utf-8"></script>
+<script src="js/aggregate.js" charset="utf-8"></script>
+<script src="js/filters.js" charset="utf-8"></script>
+<script src="js/table.js" charset="utf-8"></script>
+<script src="js/charts.js" charset="utf-8"></script>
+<script src="js/app.js" charset="utf-8"></script>
+</body>
+</html>
